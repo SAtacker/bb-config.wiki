@@ -37,23 +37,19 @@ This is the Google Summer of Code 2021 project under beagleboard.org aimed at ac
 
 ## Project Details
       
-Name: Shreyas Atre
-Mentors: Arthur Sonzogni, Abhishek Kumar, Deepak Khatri.
-Organization: BeagleBoard.org
-Code: https://github.com/SAtacker/beagle-config
-Project Page: https://summerofcode.withgoogle.com/projects/#6718016412188672
-Progress log: 
-Introductory Video: 
-Final Video: 
+* Name: Shreyas Atre
+* Mentors: Arthur Sonzogni, Abhishek Kumar, Deepak Khatri.
+* Organization: BeagleBoard.org
+* Code: https://github.com/SAtacker/beagle-config
+* Project Page: https://summerofcode.withgoogle.com/projects/#6718016412188672
+* Progress Log: https://satacker.github.io/gsoc-log/
 
 ## Conclusion
-Best to my understanding all major and not obvious goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
+* Best to my understanding all major and not obvious goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
 
-It has been a really amazing experience for me. I have learned so much in this duration. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
+* It has been a really amazing experience for me. I have learned so much in this duration. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
 
 ## Known Issues
 <a href="https://github.com/SAtacker/beagle-config/issues"> 
  <img src="https://img.shields.io/github/issues/SAtacker/beagle-config">
 </a>
-
-For progress log, visit: https://satacker.github.io/gsoc-log/
