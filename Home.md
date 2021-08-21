@@ -35,6 +35,15 @@ Welcome to the beagle-config wiki!
 This is the Google Summer of Code 2021 project under beagleboard.org aimed at achieving:
 * The functionality to make the most common low-level configuration changes in beagle devices easily and providing a terminal UI 
 
+## TOC
+- [Project Details](#project-details)
+- [Examples](https://github.com/SAtacker/beagle-config/wiki/Examples#examples)
+- [Idea & benefit](https://github.com/SAtacker/beagle-config/wiki/Idea-&-Benefit)
+  - [Ideology](https://github.com/SAtacker/beagle-config/wiki/Idea-&-Benefit#ideology)
+  - [Benefit](https://github.com/SAtacker/beagle-config/wiki/Idea-&-Benefit#benefit)
+- [Conclusion](#conclusion)
+- [Known Issues](#known-issues)
+
 ## Project Details
       
 * Name: Shreyas Atre
