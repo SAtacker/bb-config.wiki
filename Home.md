@@ -56,7 +56,7 @@ This is the Google Summer of Code 2021 project under beagleboard.org aimed at ac
 ## Conclusion
 * Best to my understanding all major and not obvious goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
 
-* It has been a really amazing experience for me. I have learned so much in this duration. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
+* It has been a really amazing experience for me. I have learned so much in this duration. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Arthur, Abhishek, and Deepak for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason, and Robert who supported me throughout the period, and making sure that I received all the required hardware on time.
 
 ## Known Issues
 <a href="https://github.com/SAtacker/beagle-config/issues"> 
