@@ -53,6 +53,7 @@ This is the Google Summer of Code 2021 project under beagleboard.org aimed at ac
 * Project Page: https://summerofcode.withgoogle.com/projects/#6718016412188672
 * Progress Log: https://satacker.github.io/gsoc-log/
 * Kanban: https://github.com/SAtacker/beagle-config/projects/1
+* Initial Video: https://youtu.be/vFUWCzqE6xI
 
 ## Conclusion
 * Best to my understanding all major and not obvious goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
