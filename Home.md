@@ -55,6 +55,16 @@ This is the Google Summer of Code 2021 project under beagleboard.org aimed at ac
 * Kanban: https://github.com/SAtacker/beagle-config/projects/1
 * Initial Video: https://youtu.be/vFUWCzqE6xI
 
+## Implementation Overview
+* The main philosophy was to make it as generic as possible.
+* `XDG` specification gives it all for the location of the config file
+* The components are pluggable meaning that additional configuration adding takes minimum changes.
+* Unlike scripts it is considerably faster incase of areas like `config-pin`
+* Because it uses `ioctl` calls from userspace to add routes to the routing table it is much faster and gives results as expected rather than having to use scripts.
+* The overhead of FTXUI is not measured by me but can be "assumed" lightweight (or similar to other libs like ncurses).
+* FTXUI is the only external dependency. Others like `connman` are assumed to be present in the Debian image provided by BeagleBoard.org.
+* TODO: It can be coupled with graphing tools to view quick graphs from various `gpio`.
+
 ## Conclusion
 * Best to my understanding all major and not obvious goals that were originally proposed have been completed. I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
 
